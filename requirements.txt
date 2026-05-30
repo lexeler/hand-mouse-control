@@ -1,0 +1,4 @@
+opencv-contrib-python>=4.9
+mediapipe>=0.10.35
+pyautogui>=0.9.54
+numpy>=1.26
